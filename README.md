@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Sirikanya 👋
 
-<!--
-**SirikanyaRa/SirikanyaRa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Technical program management in geospatial and location data operations**
 
-Here are some ideas to get you started:
+I have 10+ years at HERE Technologies running the operations behind map data: sourcing, supplier and vendor
+management, data licensing and usage agreements, QA/QC, automation, and delivery across APAC.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work on
+
+- **Data pipelines with quality gates:** normalization, geocoding, enrichment, and full-file validation
+- **Vendor and licensing governance:** tracking permitted use, redistribution, and expiry as data
+- **KPI dashboards and automation:** throughput, defect rate, on-time delivery, cost, and turnaround
+- **QA design:** dry-run planners, human-review gates, and safety limits
+
+## Portfolio
+
+👉 **[Portfolio site](https://sirikanyara.github.io/sirikanyaR/)** with case studies, a sample program plan, SQL/PostGIS
+quality metrics, and a KPI dashboard demo (all anonymized, synthetic data).
+
+## Tools
+
+SQL/PostGIS · GIS tools · JavaScript · React · Python (basic) · PowerShell · web scraping · workflow automation
+
+## Contact
+
+- Email: sirikanya.rattanawilai9@gmail.com
+
+<sub>Public repositories here contain anonymized process examples and synthetic data only.</sub>
