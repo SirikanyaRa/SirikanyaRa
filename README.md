@@ -1,6 +1,6 @@
 # Hi, I'm Sirikanya 👋
 
-**Technical program management in geospatial and location data operations**
+**Technical program management in location data operations**
 
 I have 10+ years at HERE Technologies running the operations behind map data: sourcing, supplier and vendor
 management, data licensing and usage agreements, QA/QC, automation, and delivery across APAC.
